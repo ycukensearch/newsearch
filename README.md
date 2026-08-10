@@ -5,3 +5,6 @@
 # Создание персональных страниц
 Создайте свою страницу с нормальным дизайном
 * [Создать](https://ycukensearch.github.io/newsearch/page.html)
+# Создание поиска по интернету для сайта
+Создайте свой поисковик с и вставьте на сайт
+* [Создать](https://ycukensearch.github.io/newsearch/newsearch.html)
