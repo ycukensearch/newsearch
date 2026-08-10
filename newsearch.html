@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Йцукен NewSearch: MySearch</title>
+ 
+<style>
+body,
+html {
+ margin: 0;
+ padding: 0;
+ height: 100%;
+ font-family: Impact, Arial;
+ box-sizing: border-box;
+}
+h1 {
+font-family: Impact;
+color: Black;
+}
+p {
+font-family: Arial;
+color: white;
+}
+#url-bar {
+ width: 80%;
+ padding: 10px;
+ border-radius: 64px;
+}
+
+#nav-bar {
+ display: flex;
+ align-items: center;
+ width: 100vw;
+ z-index: 1000;
+ height: 50px;
+ background: Orange;
+}
+
+#go-button {
+ padding: 10px;
+ background-color: Red;
+ border-radius: 64px;
+ color: #1b2b4c;
+ margin-left: auto;
+}
+
+#go-button:hover {
+ cursor: pointer;
+ background-color: #1b2b4c;
+ color: #f5f6f7;
+}
+
+#browser-content {
+ margin-top: 60px;
+ padding: 10px;
+}
+</style>
+ 
+
+<body>
+ <div id="nav-bar">
+  <p>Йцукен NewSearch: MySearch</p> 
+ </div>
+ <div id="browser-content">
+<h1>Создание Поиска в интернете для вашего сайта</h1>
+ <aside id="search-2" class="widget widget_search">
+<form role="search" method="get" class="search-form" action="https://ycukensearch.github.io/newsearch/search.html">		
+		<label>			
+							<input type="search" class="search-field" placeholder="Имя поисковика" value="" name="name"/>				</label>			
+ <input type="submit" class="search-submit" value="Создать поисковик!"/></form></aside>
+<p>Код для вставки<br>
+  <span class="really_text">&lt;iframe id="appFrame" referrerpolicy="unsafe-url" frameBorder="0" src="<a href='https://ycukensearch.github.io/newsearch/search.html?name=имя_поисковика' rel='ugc' target='_blank'>https://ycukensearch.github.io/sokrashatel"</a>&quot; height="600" width="600"<br />
+            sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-forms allow-downloads-without-user-activation"&gt;&lt;/iframe&gt;</span></p>
+  
+</body>
+
+</html>
