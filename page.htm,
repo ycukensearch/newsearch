@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Йцукен NewSearch: Page</title>
+ 
+<style>
+body,
+html {
+ margin: 0;
+ padding: 0;
+ height: 100%;
+ font-family: Impact, Arial;
+ box-sizing: border-box;
+}
+h1 {
+font-family: Impact;
+color: Black;
+}
+p {
+font-family: Arial;
+color: white;
+}
+#url-bar {
+ width: 80%;
+ padding: 10px;
+ border-radius: 64px;
+}
+
+#nav-bar {
+ display: flex;
+ align-items: center;
+ width: 100vw;
+ z-index: 1000;
+ height: 50px;
+ background: Orange;
+}
+
+#go-button {
+ padding: 10px;
+ background-color: Red;
+ border-radius: 64px;
+ color: #1b2b4c;
+ margin-left: auto;
+}
+
+#go-button:hover {
+ cursor: pointer;
+ background-color: #1b2b4c;
+ color: #f5f6f7;
+}
+
+#browser-content {
+ margin-top: 60px;
+ padding: 10px;
+}
+</style>
+ <link rel="shortcut icon" href="https://i.taplink.st/a/f/0/b/e/ddf761.png?1">
+</head>
+
+<body>
+ <div id="nav-bar">
+  <p>Йцукен NewSearch: Page</p> 
+ </div>
+ <div id="browser-content">
+<h1>Создание страницы</h1>
+
+
+  <aside id="search-2" class="widget widget_search">
+<form role="search" method="get" class="search-form" action="https://ycukensearch.github.io/newsearch/new.html">		
+		<label>			
+							<input type="search" class="search-field" placeholder="Адрес" value="" name="page"/>				</label>			
+ <input type="submit" class="search-submit" value="Создать!"/>
+</body>
+
+</html>
